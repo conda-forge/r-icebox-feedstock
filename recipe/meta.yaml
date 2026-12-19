@@ -3,7 +3,7 @@
 
 package:
   name: r-icebox
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: df796c6e0a771b96c124e2a5ae841064ebd3a026615e9447d739040cc36555b3
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
